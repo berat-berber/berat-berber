@@ -1,12 +1,12 @@
-I'm a backend-focused engineer who builds reliable APIs and well-structured backend services. Beyond application development, I'm exploring cloud infrastructure and AI engineering to understand better how modern software systems are built, deployed, and integrated with AI.
+I build LLM applications, RAG pipelines, and agents and take them where most AI projects never make it: production. Reliable APIs, PostgreSQL and vector search, Docker, CI/CD, and cloud infrastructure behind everything I ship.
 
 **Languages**
 
-[![Languages](https://skillicons.dev/icons?i=cs,go,py)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=py,cs,go)](https://skillicons.dev)
 
 **Backend**
 
-[![Backend](https://skillicons.dev/icons?i=dotnet,nginx,kafka,rabbitmq)](https://skillicons.dev)
+[![Backend](https://skillicons.dev/icons?i=fastapi,dotnet,nginx,kafka,rabbitmq)](https://skillicons.dev)
 
 **Databases**
 
