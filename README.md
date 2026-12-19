@@ -2,16 +2,23 @@ I build LLM applications, RAG pipelines, and agents and take them where most AI 
 
 **Languages**
 
-[![Languages](https://skillicons.dev/icons?i=py,cs,go)](https://skillicons.dev)
+![Python](https://img.shields.io/badge/Python-0d1117?logo=python&logoColor=3776AB&style=flat-square)
+![Go](https://img.shields.io/badge/Go-0d1117?logo=go&logoColor=00ADD8&style=flat-square)
 
 **Backend**
 
-[![Backend](https://skillicons.dev/icons?i=fastapi,dotnet,nginx,kafka,rabbitmq)](https://skillicons.dev)
+![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?logo=fastapi&logoColor=009688&style=flat-square)
+![NGINX](https://img.shields.io/badge/NGINX-0d1117?logo=nginx&logoColor=009639&style=flat-square)
+![Kafka](https://img.shields.io/badge/Kafka-0d1117?logo=apachekafka&logoColor=white&style=flat-square)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-0d1117?logo=rabbitmq&logoColor=FF6600&style=flat-square)
 
 **Databases**
 
-[![Databases](https://skillicons.dev/icons?i=postgres,redis)](https://skillicons.dev)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?logo=postgresql&logoColor=4169E1&style=flat-square)
+![Redis](https://img.shields.io/badge/Redis-0d1117?logo=redis&logoColor=FF4438&style=flat-square)
 
 **Infrastructure & DevOps**
 
-[![Infrastructure](https://skillicons.dev/icons?i=linux,docker,git)](https://skillicons.dev)
+![Linux](https://img.shields.io/badge/Linux-0d1117?logo=linux&logoColor=FCC624&style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-0d1117?logo=docker&logoColor=2496ED&style=flat-square)
+![Git](https://img.shields.io/badge/Git-0d1117?logo=git&logoColor=F05032&style=flat-square)
