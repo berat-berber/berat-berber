@@ -23,5 +23,9 @@ I build LLM applications, RAG pipelines, and agents and take them where most AI 
 **Infrastructure & DevOps**
 
 ![Linux](https://img.shields.io/badge/Linux-0d1117?logo=linux&logoColor=FCC624&style=flat-square)
+![Bash](https://img.shields.io/badge/Bash-0d1117?logo=gnubash&logoColor=4EAA25&style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-0d1117?logo=docker&logoColor=2496ED&style=flat-square)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0d1117?logo=kubernetes&logoColor=326CE5&style=flat-square)
 ![Git](https://img.shields.io/badge/Git-0d1117?logo=git&logoColor=F05032&style=flat-square)
+![Prometheus](https://img.shields.io/badge/Prometheus-0d1117?logo=prometheus&logoColor=E6522C&style=flat-square)
+![Grafana](https://img.shields.io/badge/Grafana-0d1117?logo=grafana&logoColor=F46800&style=flat-square)
