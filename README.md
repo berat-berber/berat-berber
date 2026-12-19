@@ -5,6 +5,14 @@ I build LLM applications, RAG pipelines, and agents and take them where most AI 
 ![Python](https://img.shields.io/badge/Python-0d1117?logo=python&logoColor=3776AB&style=flat-square)
 ![Go](https://img.shields.io/badge/Go-0d1117?logo=go&logoColor=00ADD8&style=flat-square)
 
+**AI / LLM**
+
+![LangChain](https://img.shields.io/badge/LangChain-0d1117?logo=langchain&logoColor=7FC8FF&style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?logo=langgraph&logoColor=7FC8FF&style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-0d1117?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-0d1117?logo=huggingface&logoColor=FFD21E&style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-0d1117?logo=ollama&logoColor=white&style=flat-square)
+
 **Backend**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?logo=fastapi&logoColor=009688&style=flat-square)
