@@ -19,6 +19,7 @@ I build LLM applications, RAG pipelines, and agents and take them where most AI 
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?logo=postgresql&logoColor=4169E1&style=flat-square)
 ![Redis](https://img.shields.io/badge/Redis-0d1117?logo=redis&logoColor=FF4438&style=flat-square)
+![Qdrant](https://img.shields.io/badge/Qdrant-0d1117?logo=qdrant&logoColor=DC244C&style=flat-square)
 
 **Infrastructure & DevOps**
 
